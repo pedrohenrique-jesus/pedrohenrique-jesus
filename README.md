@@ -8,7 +8,7 @@
 
 Analista de Dados com foco em **SQL, Python e Business Intelligence (Power BI e Looker Studio)**, atuando na transformação de bases brutas em indicadores claros e recomendações orientadas à tomada de decisão. 
 
-Com formação em Análise de Dados (EBAC) e graduação em andamento em Ciências Contábeis, uno rigor analítico e visão de negócio/financeira para estruturar pipelines de tratamento (ETL), investigar causas-raiz e construir dashboards executivos.
+Com formação em Análise de Dados (EBAC) e graduação em andamento em Ciências de Dados e Ciências Contábeis, uno rigor analítico e visão de negócio/financeira para estruturar pipelines de tratamento (ETL), investigar causas-raiz e construir dashboards executivos.
 
 ---
 
