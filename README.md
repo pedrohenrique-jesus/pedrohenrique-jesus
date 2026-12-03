@@ -19,11 +19,11 @@ Com formação em Análise de Dados (EBAC) e graduação em andamento em Ciênci
 * **Stack:** `Python` `Pandas` `Matplotlib` `EDA` `Looker Studio`
 
 ### 2. [Mapeamento Analítico e Tendências da Criminalidade em Londres](https://github.com/pedrohenrique-jesus/analise-criminalidade-londres)
-* **O que resolvi:** Estruturei consultas em **SQL (BigQuery)** e análises exploratórias em **Python** integradas a um painel no **Power BI** para identificar concentração geográfica e sazonalidade de ocorrências em Londres, revelando que **[inserir principal achado numérico, ex: X% das ocorrências concentram-se em Y regiões/períodos]**.
+* **O que resolvi:** Estruturei consultas em **SQL (BigQuery)** e análises exploratórias em **Python** integradas a um painel no **Power BI** para identificar concentração geográfica e sazonalidade de ocorrências em Londres.
 * **Stack:** `SQL` `Google BigQuery` `Python` `Power BI`
 
 ### 3. [Evolução Histórica e Desigualdade Regional da Mortalidade no Brasil (1996–2019)](https://github.com/pedrohenrique-jesus/taxa-mortalidade-brasil)
-* **O que resolvi:** Cruzei bases públicas do **SIM (DATASUS)** e do **IBGE** via **SQL no BigQuery** e **Python** para investigar 23 anos de registros demográficos e epidemiológicos, identificando **[inserir principal achado, ex: variação de X% nas principais causas por faixa etária/região]**.
+* **O que resolvi:** Cruzei bases públicas do **SIM (DATASUS)** e do **IBGE** via **SQL no BigQuery** e **Python** para investigar 23 anos de registros demográficos e epidemiológicos.
 * **Stack:** `SQL` `Google BigQuery` `Python` `Pandas`
 
 ### 4. [Análise de Performance Comercial, Precificação e Avaliações no E-commerce](https://github.com/pedrohenrique-jesus/Graficos-Interativos-em-Python)
