@@ -32,7 +32,7 @@ Desenvolvo projetos envolvendo análise exploratória, consultas SQL, tratamento
 ### 4. [Análise Financeira e de Operações do Mercado de Ações](https://github.com/pedrohenrique-jesus/analise-financeira-google-sheets)
 
 * **Objetivo:** Organizar e analisar operações do mercado de ações, explorando indicadores estatísticos, comportamento por cliente, classificação de perfis e tendências temporais para extrair informações relevantes da base.
-* **Stack:** `Google Sheets` `Microsoft Excel` `Estatística Descritiva` `Fórmulas` `Filtros` `Tabelas Dinâmicas`
+* **Stack:** `Google Sheets` `Estatística Descritiva` `Fórmulas` `Filtros` `Tabelas Dinâmicas`
 
 ### 5. [Modelagem Relacional e Inteligência de Operações em Restaurante](https://github.com/pedrohenrique-jesus/sql-restaurante)
 
