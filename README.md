@@ -29,10 +29,10 @@ Desenvolvo projetos envolvendo análise exploratória, consultas SQL, tratamento
 * **Objetivo:** Analisar dados públicos de mortalidade e informações demográficas para investigar a evolução dos óbitos e diferenças regionais e demográficas no Brasil.
 * **Stack:** `SQL` `Google BigQuery` `Python` `Pandas` `Looker Studio`
 
-### 4. [Análise de Performance Comercial e Avaliações no E-commerce](https://github.com/pedrohenrique-jesus/Graficos-Interativos-em-Python)
+### 4. [Análise Financeira e de Operações do Mercado de Ações](https://github.com/pedrohenrique-jesus/analise-financeira-google-sheets)
 
-* **Objetivo:** Desenvolver uma aplicação analítica interativa para explorar avaliações de clientes, descontos e diferenças de desempenho entre categorias de produtos.
-* **Stack:** `Python` `Pandas` `NumPy` `Plotly` `Dash`
+* **Objetivo:** Organizar e analisar operações do mercado de ações, explorando indicadores estatísticos, comportamento por cliente, classificação de perfis e tendências temporais para extrair informações relevantes da base.
+* **Stack:** `Google Sheets` `Microsoft Excel` `Estatística Descritiva` `Fórmulas` `Filtros` `Tabelas Dinâmicas`
 
 ### 5. [Modelagem Relacional e Inteligência de Operações em Restaurante](https://github.com/pedrohenrique-jesus/sql-restaurante)
 
